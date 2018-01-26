@@ -1,8 +1,8 @@
 ### Navigate this page:
 * [Overview](#overview)
-* [1.1.0](#1.1.0)
-* [1.2.0](#1.2.0)
-* [2.0.0](#2.0.0)
+* [1.1.0](#110)
+* [1.2.0](#120)
+* [2.0.0](#200)
 
 # Overview
 This is a short description of initial ideas of software versions bigger that 1.0.0. Detailed requirements specification will be discussed as our development process runs iteratively.
