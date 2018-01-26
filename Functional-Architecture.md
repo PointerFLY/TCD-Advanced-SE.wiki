@@ -5,7 +5,6 @@
 
 # Overview
 ![architecture](https://raw.githubusercontent.com/wiki/PointerFLY/TCD-Advanced-SE/images/tech_arch.svg?sanitize=true)
-![architecture](images/tech_arch.svg?sanitize=true)
 
 # Description
 
